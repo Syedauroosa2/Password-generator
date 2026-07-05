@@ -1,0 +1,94 @@
+
+body{
+    background-color: cadetblue;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+     font-family:serif;
+}
+ 
+.container{
+    background-color:rgba(83, 189, 189);
+    padding: 60px;
+    border-radius: 17px;
+    width: 500px;
+     box-shadow: 2px 4px 15px grey;
+     text-align: center;
+    
+}
+
+#password{
+    width: 60%;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 4px 6px 18px rgb(243, 242, 242);
+    font-size: 16px;
+    border: 1px solid grey;
+}
+
+#copy{
+     padding: 3px;
+    margin: 10px;
+    width: 35%;
+    border-radius: 10px;
+    border: 1px solid grey;
+    cursor: pointer;
+    font-size: 16px;
+   background-color: white;
+   color: grey;
+   position: relative;
+   top: 20px;
+}
+
+h1{
+    font-weight: 500;
+    font-size: 40px;
+}
+
+span{
+    color: rgb(62, 122, 62);
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+button{
+    padding: 8px;
+    margin: 7px;
+    width: 35%;
+    border-radius: 10px;
+    border: 1px solid grey;
+    cursor: pointer;
+    font-size: 16px;
+   background-color: white;
+   color: grey;
+   position: relative;
+   top: 15px;
+    
+}
+
+button:hover{
+  background-color: rgb(74, 168, 168);
+  color: black;
+
+}
+
+img{
+    position: relative;
+    top: 6px;
+}
+
+#length{
+    padding: 3px;
+    margin: 4px;
+    width: 20%;
+    border-radius: 10px;
+    border: 1px solid grey;
+    cursor: pointer;
+    font-size: 16px;
+   background-color: white;
+   color: grey;
+   
+}
+
